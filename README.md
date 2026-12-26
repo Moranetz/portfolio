@@ -1,11 +1,9 @@
 # portfolio
 
-Cassette-tape themed portfolio site — live Canvas gameplay previews, behavioral scroll tracking, unlock progression. Dark mode only.
+An old version of my portfolio, designed as a shelf of cassette tapes, with small game previews drawn live in the page and a counter for how many projects you've opened.
 
-This is an experimental portfolio surface. For the curated showcase used in current applications, see [Moranetz/selected-work](https://github.com/Moranetz/selected-work) — live at [moranetz.github.io/selected-work](https://moranetz.github.io/selected-work/).
+Two other designs are here too: `imessage.html` is laid out like a message inbox and `rx.html` like a pharmacy.
 
-## Stack
+I've kept it for the design. The numbers and descriptions are out of date, so for current work see [selected-work](https://moranetz.github.io/selected-work/).
 
-- Static HTML + CSS + JavaScript
-- Canvas-rendered gameplay previews (no framework)
-- Dark-mode only
+It's plain HTML and JavaScript. Open any of the three pages in a browser.
