@@ -886,13 +886,13 @@ footer p {
 
   <p>ReadTheRoom looks exactly like your iMessage inbox. Same bubbles. Same typing indicator. Same three dots that make your stomach tighten a little while you wait for a response. Except every person in your inbox is fictional, and every conversation is a scenario where real persuasion psychology determines whether you succeed or fail.</p>
 
-  <p>14 characters. Each one has an attachment style, Big Five personality scores, defense mechanisms, and specific vulnerabilities. You can send the same message to the anxious-attached friend and the avoidant coworker and watch it land completely differently. You can&rsquo;t memorize a script. You have to read the person.</p>
+  <p>16 characters. Each one has an attachment style, Big Five personality scores, defense mechanisms, and specific vulnerabilities. You can send the same message to the anxious-attached friend and the avoidant coworker and watch it land completely differently. You can&rsquo;t memorize a script. You have to read the person.</p>
 
-  <p>I built a scoring engine across four dimensions: read, rapport, frame, close. And then I built the last character &mdash; <span class="highlight">a therapist &mdash; and gave her a single entry where her defense mechanisms should be: &ldquo;None &mdash; she detects yours.&rdquo;</span></p>
+  <p>I built a scoring engine with points for charm, framing, leverage, empathy and timing. And then I built the last character &mdash; <span class="highlight">a therapist &mdash; and gave her a single entry where her defense mechanisms should be: &ldquo;None &mdash; she detects yours.&rdquo;</span></p>
 
   <p>When you open Forecast, you see a weather app. Cloud cover. Temperature. Atmospheric pressure. A sky that shifts from clear to overcast to stormy across the day. Only you know what it actually means. The weather is your hormones. The forecast is your cycle. And the reason it&rsquo;s disguised is a design constraint that drove every pixel: this is nobody&rsquo;s business but yours.</p>
 
-  <p>Underneath the weather metaphor there&rsquo;s a pattern engine tracking data across months &mdash; correlations your conscious mind would never catch. And a Vault for the entries you&rsquo;d never put in an app anyone could see over your shoulder.</p>
+  <p>Underneath the weather, the app saves each prediction it makes and never rewrites one. Later it tells you how many came true.</p>
 
   <p>You&rsquo;re probably starting to notice something about these projects.</p>
 
@@ -1141,11 +1141,11 @@ const projects = [
     chem: 'oxytocin',
     chemName: 'OXYTOCIN',
     project: 'Read the Room',
-    desc: 'Social bonding agent. Builds trust literacy through simulated conversation.',
+    desc: 'A texting game that scores kind replies and selfish ones on the same scale.',
     rx: 'RTR-2024',
-    dose: '14 NPCs / 40+ techniques',
-    tags: ['SwiftUI', 'Claude AI'],
-    url: 'https://read-the-room-psi.vercel.app',
+    dose: '16 characters / 23 conversations',
+    tags: ['SwiftUI', 'Game'],
+    url: 'https://github.com/Moranetz/read-the-room-ios',
     rotate: 1.5,
     hasCanvas: true,
     canvasId: 'cv0'
@@ -1154,11 +1154,11 @@ const projects = [
     chem: 'dopamine',
     chemName: 'DOPAMINE',
     project: 'Signify',
-    desc: 'The reward loop. Variable ratio reinforcement disguised as language education.',
+    desc: 'Teaches 50 signs in American Sign Language. Nobody who signs has checked them yet.',
     rx: 'SIG-2024',
     dose: '50 signs / 10 units',
     tags: ['SwiftUI', 'Gamification'],
-    url: 'https://sign-language-app-seven.vercel.app',
+    url: '',
     rotate: -2,
     hasCanvas: true,
     canvasId: 'cv1'
@@ -1167,7 +1167,7 @@ const projects = [
     chem: 'vasopressin',
     chemName: 'VASOPRESSIN',
     project: 'Forecast',
-    desc: 'Cycle intelligence compound. Hormone data disguised as atmospheric conditions.',
+    desc: 'A cycle app that looks like the weather, and keeps count of how often it was right.',
     rx: 'FRC-2024',
     dose: 'Daily / Cycle-synced',
     tags: ['SwiftUI', 'Health'],
@@ -1180,9 +1180,9 @@ const projects = [
     chem: 'serotonin',
     chemName: 'SEROTONIN',
     project: 'Wild Hearts',
-    desc: 'Mastery stabilizer. The calm satisfaction of nurturing, building, protecting.',
+    desc: 'Feed a wild animal three times and it starts to trust you. Leave it too long and it bolts.',
     rx: 'WH-2024',
-    dose: 'Procedural / Infinite',
+    dose: '3 meals',
     tags: ['CoreGraphics', 'Game'],
     url: 'https://wild-farm.vercel.app',
     rotate: 2.5,
@@ -1193,9 +1193,9 @@ const projects = [
     chem: 'norepinephrine',
     chemName: 'NOREPINEPHRINE',
     project: 'ClearFrame',
-    desc: 'Cognitive sharpener. Heightens critical analysis of information streams.',
+    desc: 'Points out the persuasive wording in an article and gives the best case for each side.',
     rx: 'CF-2024',
-    dose: 'Real-time / Per article',
+    dose: 'Per article',
     tags: ['React', 'Chrome Extension'],
     url: 'https://github.com/Moranetz/clearframe-public', // Chrome extension — no web deploy
     rotate: -2.5,
@@ -1206,9 +1206,9 @@ const projects = [
     chem: 'endorphin',
     chemName: 'ENDORPHIN',
     project: 'PostBridge MCP',
-    desc: "Builder's high. The satisfaction of infrastructure that other tools depend on.",
+    desc: "Lets an AI assistant post to Reddit and X without posting the same thing twice.",
     rx: 'PB-2024',
-    dose: '50 tools / On demand',
+    dose: 'Kept as history',
     tags: ['Python', 'MCP', 'Claude'],
     url: '', // Python MCP — no web deploy
     rotate: 1,

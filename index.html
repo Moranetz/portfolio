@@ -319,7 +319,7 @@ body::after{content:'';position:fixed;inset:0;z-index:1;pointer-events:none;opac
   <header class="hdr">
     <h1>moranetz</h1>
     <div class="sub">selected works &mdash; 2024</div>
-    <p><strong>Serious utility</strong> disguised as something engaging. Psychology-informed apps with behavioral science you don't notice until it's working.</p>
+    <p><strong>Six projects about how people behave.</strong> Each has a small live preview.</p>
   </header>
 
   <div class="prog" id="prog">
@@ -349,12 +349,12 @@ const REEL_SVG = `<svg class="reel-svg" viewBox="0 0 60 60"><circle cx="30" cy="
 const ARROW_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>`;
 
 const P=[
-  {title:'Read the Room',desc:'Influence training disguised as iMessage. 14 characters, 40+ techniques. Practice persuasion, negotiation, and social intelligence in realistic chat scenarios.',tags:[['SwiftUI','var(--purple)'],['Claude AI','var(--magenta)']],labelBg:'#e8e0f0',labelColor:'#2a1f3d',stripe:'#8b6cff',glow:'rgba(139,108,255,0.08)',track:'A1 · SwiftUI · iOS',cat:'persuasion',url:'https://github.com/moranetz/read-the-room-ios'},
-  {title:'Signify',desc:'Gamified ASL learning — Duolingo-grade engagement, 50 signs, zero-dependency hand renderer. Real-time gesture recognition with progressive difficulty scaling.',tags:[['SwiftUI','var(--magenta)'],['Gamified','var(--amber)']],labelBg:'#f0e6f8',labelColor:'#3a1f4d',stripe:'#d946ef',glow:'rgba(217,70,239,0.08)',track:'A2 · SwiftUI · Gamification',cat:'learning',url:''},
-  {title:'Forecast',desc:'Hormone cycle intelligence disguised as a weather app. Animated sky, Vault for private data. Predictive insights mapped to atmospheric metaphors.',tags:[['SwiftUI','var(--blue)'],['Health','var(--cyan)']],labelBg:'#dce8f8',labelColor:'#1a2d4d',stripe:'#60a5fa',glow:'rgba(96,165,250,0.08)',track:'A3 · SwiftUI · iOS 17+',cat:'health',url:''},
-  {title:'Wild Hearts',desc:'Open-world animal taming & breeding. Procedural terrain, creature AI, day/night cycle. No sprites — pure Core Graphics rendering at 60fps.',tags:[['Game','var(--green)'],['CoreGraphics','var(--cyan)']],labelBg:'#e0f0e4',labelColor:'#1a3d24',stripe:'#4ade80',glow:'rgba(74,222,128,0.08)',track:'B1 · CoreGraphics · Game',cat:'game',url:''},
-  {title:'ClearFrame',desc:'Media bias & persuasion detection. Steelmans both sides, finds common ground. Chrome extension that analyzes articles in real-time.',tags:[['React','var(--cyan)'],['Chrome Ext','var(--rose)']],labelBg:'#e0f4f4',labelColor:'#1a3d3d',stripe:'#22d3ee',glow:'rgba(34,211,238,0.08)',track:'B2 · React · Chrome Extension',cat:'media',url:'https://github.com/Moranetz/clearframe-public'},
-  {title:'PostBridge MCP',desc:'50 AI marketing tools as MCP server — viral scoring, competitive intel, Reddit authority. ',tags:[['MCP','var(--rose)'],['Python','var(--amber)']],labelBg:'#f8e8e0',labelColor:'#4d2a1a',stripe:'#fb7185',glow:'rgba(251,113,133,0.08)',track:'B3 · Python · Supabase · Claude',cat:'ai',url:''},
+  {title:'Read the Room',desc:'You get someone\'s messages, work out what they mean, and build a reply. 16 characters, 23 conversations. The last is with your therapist, who sees through all of it.',tags:[['SwiftUI','var(--purple)'],['Game','var(--magenta)']],labelBg:'#e8e0f0',labelColor:'#2a1f3d',stripe:'#8b6cff',glow:'rgba(139,108,255,0.08)',track:'A1 · SwiftUI · iOS',cat:'persuasion',url:'https://github.com/moranetz/read-the-room-ios'},
+  {title:'Signify',desc:'Teaches 50 American Sign Language signs, with a faint second hand showing where to move. Every hand is drawn in code. Nobody who signs has checked them yet.',tags:[['SwiftUI','var(--magenta)'],['Gamified','var(--amber)']],labelBg:'#f0e6f8',labelColor:'#3a1f4d',stripe:'#d946ef',glow:'rgba(217,70,239,0.08)',track:'A2 · SwiftUI · Gamification',cat:'learning',url:''},
+  {title:'Forecast',desc:'A cycle app that looks like a weather app. It saves each prediction and later tells you how many came true. The data stays on your phone.',tags:[['SwiftUI','var(--blue)'],['Health','var(--cyan)']],labelBg:'#dce8f8',labelColor:'#1a2d4d',stripe:'#60a5fa',glow:'rgba(96,165,250,0.08)',track:'A3 · SwiftUI · iOS 17+',cat:'health',url:''},
+  {title:'Wild Hearts',desc:'Find wild animals, feed one three times and it starts to trust you. Some pairs have hybrid young. The animals and land are drawn in code.',tags:[['Game','var(--green)'],['CoreGraphics','var(--cyan)']],labelBg:'#e0f0e4',labelColor:'#1a3d24',stripe:'#4ade80',glow:'rgba(74,222,128,0.08)',track:'B1 · CoreGraphics · Game',cat:'game',url:''},
+  {title:'ClearFrame',desc:'Reads an article, points out the persuasive wording and gives the best case for each side. A website and a Chrome extension.',tags:[['React','var(--cyan)'],['Chrome Ext','var(--rose)']],labelBg:'#e0f4f4',labelColor:'#1a3d3d',stripe:'#22d3ee',glow:'rgba(34,211,238,0.08)',track:'B2 · React · Chrome Extension',cat:'media',url:'https://github.com/Moranetz/clearframe-public'},
+  {title:'PostBridge MCP',desc:'Posts to Reddit and X from an AI assistant, and avoids posting the same thing twice. Kept as history.',tags:[['MCP','var(--rose)'],['Python','var(--amber)']],labelBg:'#f8e8e0',labelColor:'#4d2a1a',stripe:'#fb7185',glow:'rgba(251,113,133,0.08)',track:'B3 · Python · MCP',cat:'ai',url:''},
 ];
 
 const typeMarks=['C-60','TYPE II','C-90','TYPE I','C-60','TYPE II'];
