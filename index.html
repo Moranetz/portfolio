@@ -349,12 +349,12 @@ const REEL_SVG = `<svg class="reel-svg" viewBox="0 0 60 60"><circle cx="30" cy="
 const ARROW_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>`;
 
 const P=[
-  {title:'Read the Room',desc:'Influence training disguised as iMessage. 14 NPCs, 40+ peer-reviewed techniques. Practice persuasion, negotiation, and social intelligence in realistic chat scenarios.',tags:[['SwiftUI','var(--purple)'],['Claude AI','var(--magenta)']],labelBg:'#e8e0f0',labelColor:'#2a1f3d',stripe:'#8b6cff',glow:'rgba(139,108,255,0.08)',track:'A1 · SwiftUI · iOS',cat:'persuasion',url:'https://github.com/moranetz/read-the-room-ios'},
-  {title:'Signify',desc:'Gamified ASL learning — Duolingo-grade engagement, 50 signs, zero-dependency hand renderer. Real-time gesture recognition with progressive difficulty scaling.',tags:[['SwiftUI','var(--magenta)'],['Gamified','var(--amber)']],labelBg:'#f0e6f8',labelColor:'#3a1f4d',stripe:'#d946ef',glow:'rgba(217,70,239,0.08)',track:'A2 · SwiftUI · Gamification',cat:'learning',url:'https://github.com/moranetz/sign-language-app'},
-  {title:'Forecast',desc:'Hormone cycle intelligence disguised as a weather app. Animated sky, Vault for private data. Predictive insights mapped to atmospheric metaphors.',tags:[['SwiftUI','var(--blue)'],['Health','var(--cyan)']],labelBg:'#dce8f8',labelColor:'#1a2d4d',stripe:'#60a5fa',glow:'rgba(96,165,250,0.08)',track:'A3 · SwiftUI · iOS 17+',cat:'health',url:'https://github.com/moranetz/forecast-ios'},
-  {title:'Wild Hearts',desc:'Open-world animal taming & breeding. Procedural terrain, creature AI, day/night cycle. No sprites — pure Core Graphics rendering at 60fps.',tags:[['Game','var(--green)'],['CoreGraphics','var(--cyan)']],labelBg:'#e0f0e4',labelColor:'#1a3d24',stripe:'#4ade80',glow:'rgba(74,222,128,0.08)',track:'B1 · CoreGraphics · Game',cat:'game',url:'https://github.com/moranetz/Wild-Farm'},
-  {title:'ClearFrame',desc:'Media bias & persuasion detection. Steelmans both sides, finds common ground. Chrome extension that analyzes articles in real-time.',tags:[['React','var(--cyan)'],['Chrome Ext','var(--rose)']],labelBg:'#e0f4f4',labelColor:'#1a3d3d',stripe:'#22d3ee',glow:'rgba(34,211,238,0.08)',track:'B2 · React · Chrome Extension',cat:'media',url:'https://github.com/moranetz/ground-news'},
-  {title:'PostBridge MCP',desc:'50 AI marketing tools as MCP server — viral scoring, competitive intel, Reddit authority. Production-grade infrastructure for Claude-powered workflows.',tags:[['MCP','var(--rose)'],['Python','var(--amber)']],labelBg:'#f8e8e0',labelColor:'#4d2a1a',stripe:'#fb7185',glow:'rgba(251,113,133,0.08)',track:'B3 · Python · Supabase · Claude',cat:'ai',url:'https://github.com/moranetz/post-bridge-mcp'},
+  {title:'Read the Room',desc:'Influence training disguised as iMessage. 14 characters, 40+ techniques. Practice persuasion, negotiation, and social intelligence in realistic chat scenarios.',tags:[['SwiftUI','var(--purple)'],['Claude AI','var(--magenta)']],labelBg:'#e8e0f0',labelColor:'#2a1f3d',stripe:'#8b6cff',glow:'rgba(139,108,255,0.08)',track:'A1 · SwiftUI · iOS',cat:'persuasion',url:'https://github.com/moranetz/read-the-room-ios'},
+  {title:'Signify',desc:'Gamified ASL learning — Duolingo-grade engagement, 50 signs, zero-dependency hand renderer. Real-time gesture recognition with progressive difficulty scaling.',tags:[['SwiftUI','var(--magenta)'],['Gamified','var(--amber)']],labelBg:'#f0e6f8',labelColor:'#3a1f4d',stripe:'#d946ef',glow:'rgba(217,70,239,0.08)',track:'A2 · SwiftUI · Gamification',cat:'learning',url:''},
+  {title:'Forecast',desc:'Hormone cycle intelligence disguised as a weather app. Animated sky, Vault for private data. Predictive insights mapped to atmospheric metaphors.',tags:[['SwiftUI','var(--blue)'],['Health','var(--cyan)']],labelBg:'#dce8f8',labelColor:'#1a2d4d',stripe:'#60a5fa',glow:'rgba(96,165,250,0.08)',track:'A3 · SwiftUI · iOS 17+',cat:'health',url:''},
+  {title:'Wild Hearts',desc:'Open-world animal taming & breeding. Procedural terrain, creature AI, day/night cycle. No sprites — pure Core Graphics rendering at 60fps.',tags:[['Game','var(--green)'],['CoreGraphics','var(--cyan)']],labelBg:'#e0f0e4',labelColor:'#1a3d24',stripe:'#4ade80',glow:'rgba(74,222,128,0.08)',track:'B1 · CoreGraphics · Game',cat:'game',url:''},
+  {title:'ClearFrame',desc:'Media bias & persuasion detection. Steelmans both sides, finds common ground. Chrome extension that analyzes articles in real-time.',tags:[['React','var(--cyan)'],['Chrome Ext','var(--rose)']],labelBg:'#e0f4f4',labelColor:'#1a3d3d',stripe:'#22d3ee',glow:'rgba(34,211,238,0.08)',track:'B2 · React · Chrome Extension',cat:'media',url:'https://github.com/Moranetz/clearframe-public'},
+  {title:'PostBridge MCP',desc:'50 AI marketing tools as MCP server — viral scoring, competitive intel, Reddit authority. ',tags:[['MCP','var(--rose)'],['Python','var(--amber)']],labelBg:'#f8e8e0',labelColor:'#4d2a1a',stripe:'#fb7185',glow:'rgba(251,113,133,0.08)',track:'B3 · Python · Supabase · Claude',cat:'ai',url:''},
 ];
 
 const typeMarks=['C-60','TYPE II','C-90','TYPE I','C-60','TYPE II'];
@@ -383,10 +383,10 @@ P.forEach((p, i) => {
         <div class="ub-title">${p.title}</div>
         <div class="ub-desc">${p.desc}</div>
         <div class="ub-tags">${p.tags.map(t => `<span class="utag" style="color:${t[1]}">${t[0]}</span>`).join('')}</div>
-        <a class="ub-btn" href="${p.url}" target="_blank">
+        ${p.url ? `<a class="ub-btn" href="${p.url}" target="_blank">
           View on GitHub &rarr;
           ${ARROW_SVG}
-        </a>
+        </a>` : ''}
       </div>
       <div class="cassette${locked}" id="c${i}" data-idx="${i}" data-url="${p.url}" style="--glow:${p.glow}">
         <div class="stripe" style="background:linear-gradient(180deg,${p.stripe},${p.stripe}88)"></div>
